@@ -1,0 +1,71 @@
+spring:
+  application:
+    name: demo  # 应用名称
+  profiles:
+    active: "@spring.profiles.active@"  # 激活的环境配置（dev/prod/test）
+#  datasource:
+#    # 数据库
+#    driver-class-name: com.mysql.cj.jdbc.Driver
+#    url: jdbc:mysql://localhost:3306/demo?useUnicode=true&characterEncoding=utf8&zeroDateTimeBehavior=convertToNull&transformedBitIsBoolean=true&allowMultiQueries=true&useSSL=false&allowPublicKeyRetrieval=true&tinyInt1isBit=false&allowLoadLocalInfile=true&allowLocalInfile=true&allowUrlInLocalInfile=true&allowPublicKeyRetrieval=true&allowMultiQueries=true&allowLoadLocalInfile=true&allowLocalInfile=true&allowUrlInLocalInfile=
+#    username: root
+#    password: root
+#  多数据源配置
+#  datasource:
+#    # 主数据库连接信息
+#    primary:
+#      url: jdbc:mysql://localhost:3306/primary_db?useUnicode=true&characterEncoding=utf8&zeroDateTimeBehavior=convertToNull&transformedBitIsBoolean=true&allowMultiQueries=true&useSSL=false&allowPublicKeyRetrieval=true
+#      username: root
+#      password: root
+#      driver-class-name: com.mysql.cj.jdbc.Driver
+#      # 连接池配置（可选）
+#      hikari:
+#        maximum-pool-size: 20
+#        minimum-idle: 5
+#        connection-timeout: 30000
+#
+#    # 第二个数据库配置
+#    secondary:
+#      url: jdbc:mysql://localhost:3306/secondary_db?useUnicode=true&characterEncoding=utf8&zeroDateTimeBehavior=convertToNull&transformedBitIsBoolean=true&allowMultiQueries=true&useSSL=false&allowPublicKeyRetrieval=true
+#      username: secondary_user
+#      password: secondary_password
+#      driver-class-name: com.mysql.cj.jdbc.Driver
+#      # 连接池配置（可选）
+#      hikari:
+#        maximum-pool-size: 15
+#        minimum-idle: 3
+#        connection-timeout: 30000
+
+  # redis
+  redis:
+    host: localhost
+    port: 6379
+    password:
+    database: 0
+  # session
+  session:
+    timeout: 86400
+    store-type: redis
+# MyBatis 配置
+mybatis:
+  # MyBatis 配置文件路径（可选）
+  config-location: classpath:mybatis/mybatis-config.xml
+  # Mapper XML 文件路径
+  mapper-locations: classpath:mybatis/mapper/*.xml
+  # 实体类包路径（用于别名扫描）
+  type-aliases-package: com.example.demo.entity
+  # 全局配置
+  configuration:
+    # 开启驼峰命名转换
+    map-underscore-to-camel-case: true
+    # 打印 SQL 日志
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+
+server:
+  port: 8081
+  server:
+    context-path: /api
+    session:
+      cookie:
+        domain: localhost
+

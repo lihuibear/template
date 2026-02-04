@@ -1,0 +1,25 @@
+spring:
+#  datasource:
+#    url: jdbc:mysql://localhost:3306/demo_dev?useUnicode=true&characterEncoding=utf8&zeroDateTimeBehavior=convertToNull&transformedBitIsBoolean=true&allowMultiQueries=true&useSSL=false&allowPublicKeyRetrieval=true&tinyInt1isBit=false&allowLoadLocalInfile=true&allowLocalInfile=true&allowUrlInLocalInfile=true&allowPublicKeyRetrieval=true&allowMultiQueries=true&allowLoadLocalInfile=true&allowLocalInfile=true&allowUrlInLocalInfile=
+#    username: dev_user
+#    password: dev_password
+#  redis:
+#    host: localhost
+#    port: 6379
+#    password: dev_redis_password
+#    database: 1
+
+# knife4j 配置
+knife4j:
+  enable: true
+  openapi:
+    title: "测试环境接口文档"
+    description: "测试环境接口文档"
+    version: "1.0.0"
+    group:
+      default:
+        api-rule: package
+        api-rule-resources:
+          - com.lihui.java8_template.controller
+server:
+  port: 8082

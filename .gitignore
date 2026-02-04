@@ -1,5 +1,11 @@
-*/node_modules
+*/.idea
 
+# 前端的
 */dist
 */dist_*
 */build
+*/node_modules
+
+
+# 后端的
+*/target

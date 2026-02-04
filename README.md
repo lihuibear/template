@@ -9,7 +9,7 @@
 | [Vue 3 通用前端模板](https://github.com/lihuibear/template/tree/master/frontend-vue3)            | 通用 Vue 3 前端模板 Web版（Element Plus） | 前端 |
 | [Vue 3 通用前端模板（Vant）](https://github.com/lihuibear/template/tree/master/frontend-vue3-vant) | 通用 Vue 3 前端模板 h5版（Vant）          | 前端 |
 
-| [Vue 3 通用前端模板（Vant）](https://github.com/lihuibear/template/tree/master/java8_template) | 通用java后端模板（java8+SpringBoot2）    | 后端 |
+| [java8+SpringBoot2](https://github.com/lihuibear/template/tree/master/java8_template) | 通用java后端模板（java8+SpringBoot2）    | 后端 |
 
 ## ✨ 核心优势
 
